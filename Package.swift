@@ -2,15 +2,15 @@
 import PackageDescription
 
 let package = Package(
-    name: "osaurus-macos-use",
+    name: "noma-macos-use",
     platforms: [.macOS(.v13)],
     products: [
-        .library(name: "osaurus-macos-use", type: .dynamic, targets: ["osaurus_macos_use"])
+        .library(name: "noma-macos-use", type: .dynamic, targets: ["noma_macos_use"])
     ],
     targets: [
         .target(
-            name: "osaurus_macos_use",
-            path: "Sources/osaurus_macos_use",
+            name: "noma_macos_use",
+            path: "Sources/noma_macos_use",
             linkerSettings: [
                 .linkedFramework("ApplicationServices"),
                 .linkedFramework("CoreGraphics"),
@@ -18,9 +18,9 @@ let package = Package(
             ]
         ),
         .testTarget(
-            name: "osaurus_macos_use_tests",
-            dependencies: ["osaurus_macos_use"],
-            path: "Tests/osaurus_macos_use_tests"
+            name: "noma_macos_use_tests",
+            dependencies: ["noma_macos_use"],
+            path: "Tests/noma_macos_use_tests"
         )
     ]
 )

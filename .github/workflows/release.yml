@@ -8,7 +8,7 @@ on:
 
 jobs:
   release:
-    uses: dinoki-ai/osaurus-tools/.github/workflows/build-plugin.yml@master
+    uses: dinoki-ai/noma-tools/.github/workflows/build-plugin.yml@master
     permissions:
       contents: write
     secrets: inherit

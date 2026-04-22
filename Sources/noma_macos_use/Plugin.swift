@@ -425,13 +425,13 @@ nonisolated(unsafe) private var api: osr_plugin_api = {
   api.get_manifest = { _ in
     let manifest = """
       {
-        "plugin_id": "osaurus.macos-use",
+        "plugin_id": "noma.macos-use",
         "name": "macOS Use",
         "description": "Efficient macOS automation via accessibility APIs - supports element-based interactions, smart filtering, and decoupled actions/observations for minimal context usage",
         "license": "MIT",
         "authors": ["Dinoki Labs"],
         "min_macos": "13.0",
-        "min_osaurus": "0.5.0",
+        "min_noma": "0.5.0",
         "capabilities": {
           "tools": [
             {
@@ -776,7 +776,7 @@ nonisolated(unsafe) private var api: osr_plugin_api = {
 
 // MARK: - Plugin Entry Point
 
-@_cdecl("osaurus_plugin_entry")
-public func osaurus_plugin_entry() -> UnsafeRawPointer? {
+@_cdecl("noma_plugin_entry")
+public func noma_plugin_entry() -> UnsafeRawPointer? {
   return UnsafeRawPointer(&api)
 }

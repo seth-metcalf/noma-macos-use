@@ -1,7 +1,7 @@
 import Foundation
 import Testing
 
-@testable import osaurus_macos_use
+@testable import noma_macos_use
 
 // MARK: - C ABI Mirror Types
 
@@ -29,7 +29,7 @@ private struct PluginAPI {
 
 /// Load the plugin API from the entry point
 private func loadAPI() -> PluginAPI {
-  let rawPtr = osaurus_plugin_entry()!
+  let rawPtr = noma_plugin_entry()!
   return rawPtr.load(as: PluginAPI.self)
 }
 
@@ -65,9 +65,9 @@ private func parseJSON(_ json: String) -> [String: Any]? {
 
 @Suite("Plugin Entry Point")
 struct PluginEntryTests {
-  @Test("osaurus_plugin_entry returns a valid API pointer")
+  @Test("noma_plugin_entry returns a valid API pointer")
   func entryReturnsValidPointer() {
-    let ptr = osaurus_plugin_entry()
+    let ptr = noma_plugin_entry()
     #expect(ptr != nil)
   }
 
@@ -119,7 +119,7 @@ struct ManifestTests {
     api.freeString!(manifestPtr)
 
     let json = parseJSON(manifest)!
-    #expect(json["plugin_id"] as? String == "osaurus.macos-use")
+    #expect(json["plugin_id"] as? String == "noma.macos-use")
     #expect(json["name"] as? String == "macOS Use")
     #expect(json["min_macos"] as? String == "13.0")
   }

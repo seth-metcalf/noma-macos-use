@@ -1,12 +1,12 @@
 ---
-name: osaurus-macos-use
+name: noma-macos-use
 description: Control macOS via accessibility APIs. Use when the user asks to interact with native Mac apps, automate UI tasks, browse the web in Safari, fill forms, navigate menus, or perform any on-screen action.
 metadata:
-  author: osaurus
+  author: noma
   version: "0.2.0"
 ---
 
-# Osaurus macOS Use
+# Noma macOS Use
 
 Automate macOS through accessibility APIs. This plugin gives you direct control over any application's UI — click buttons, type text, fill forms, navigate menus, browse the web in Safari, and more.
 

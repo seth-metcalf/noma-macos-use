@@ -1,6 +1,6 @@
-# osaurus-macos-use
+# noma-macos-use
 
-An Osaurus plugin for efficient macOS automation via accessibility APIs. Features decoupled actions/observations, element-based interactions, and smart filtering for minimal context usage.
+An Noma plugin for efficient macOS automation via accessibility APIs. Features decoupled actions/observations, element-based interactions, and smart filtering for minimal context usage.
 
 ## Prerequisites
 
@@ -8,7 +8,7 @@ An Osaurus plugin for efficient macOS automation via accessibility APIs. Feature
 
 - System Settings > Privacy & Security > Accessibility
 
-Add the application using this plugin (e.g., Osaurus, or your terminal if running from CLI).
+Add the application using this plugin (e.g., Noma, or your terminal if running from CLI).
 
 ## Architecture
 
@@ -88,9 +88,9 @@ swift build -c release
 Install locally:
 
 ```bash
-osaurus manifest extract .build/release/libosaurus-macos-use.dylib
-osaurus tools package osaurus.macos-use 0.2.0
-osaurus tools install ./osaurus.macos-use-0.2.0.zip
+noma manifest extract .build/release/libnoma-macos-use.dylib
+noma tools package noma.macos-use 0.2.0
+noma tools install ./noma.macos-use-0.2.0.zip
 ```
 
 ## Publishing
